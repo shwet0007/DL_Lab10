@@ -4,6 +4,10 @@ This project uses an LSTM neural network to predict Delhi temperature values fro
 
 The notebook file is `DL_Lab10.ipynb`, and the dataset file is `DailyDelhiClimateTrain.csv`.
 
+## Google Drive Folder
+
+- [DL Lab 10 Google Drive Folder](https://drive.google.com/drive/folders/1tq9TehV3p8IGtAUU-DI1CQSSOO3FO_5r)
+
 ## What This Project Does
 
 The code follows these main steps:
@@ -233,4 +237,3 @@ In this notebook, only `date` and `meantemp` are used.
 - Scaling is important because neural networks usually train better when input values are small and consistent.
 - The model uses the previous 30 days of temperature to predict the next day's temperature.
 - The 7-day forecast is made step by step. After predicting one day, that prediction is reused to help predict the next day.
-
